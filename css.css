@@ -1,0 +1,209 @@
+:root{
+    --primary-color: white;
+    --primary-background-color: #270d0d;
+} 
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* styling the nav-bar-section inks */
+.nav-bar{
+    position: fixed;
+    width: 100%;
+    height: 80px;
+    background-color: var(--primary-background-color);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+    
+}
+.nav-links ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+}
+.nav-links ul li{
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+.nav-links ul li:hover{
+    position: relative;
+    border-radius: 2px;
+    border: 0.8px solid rgba(255, 255, 255, 0.603);
+}
+.nav-links ul li a{
+    text-decoration: none;
+    color: var(--primary-color);
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+
+/* styling the logo part */
+.logo{
+    color: var(--primary-color);
+    margin: 30px;
+    cursor: pointer;
+}
+
+.nav-links-side-bar{
+    /* display: none; */
+    visibility: hidden ;
+    min-width: 90%;
+    /* margin: 0 auto; */
+    display: grid;
+    margin-top: 350px;
+    background-color: var(--primary-background-color);
+    position: absolute;
+    box-sizing: border-box;
+    overflow: hidden;  
+}
+/* styling the close icon the bar-section */
+
+.menu-icon{
+    font-size: 25px;
+    /* display: none; */
+    visibility: hidden;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+/* hoering effect on the Hambanger */
+.menu-i:hover{
+     color: #eeeeee;
+}
+
+.nav-links-side-bar ul i:hover {
+    color: #eeeeee;
+}
+
+.nav-links-side-bar ul{
+    padding: 10px;
+}
+.nav-links-side-bar ul li{
+    border: 1px solid gray;
+    margin: 10px auto ;
+    padding: 10px  9px;
+    width: 90%;
+    cursor: pointer;
+    transition: 0.5s ease;
+    list-style: none;
+}
+
+.nav-links-side-bar ul li:hover{
+    border: 1px solid blueviolet;
+}
+.nav-links-side-bar ul li a{
+    text-decoration: none;
+    /* color: #270d0d; */
+    color: #ffffff;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+/* home page main styling */
+.home-section{
+    background-image: url("./image.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 93vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.home-section h1{
+    color: white;
+    font-size: 75px;
+    margin: 0;
+    margin-top: 20px;
+}
+
+.home-section p{
+    color: white;
+    font-size: 24px;
+    margin-top: 5px;
+    margin: 10px;
+}
+
+.home-section button{
+    margin-top: 20px;
+    padding: 15px 30px;
+    font-size: 18px;
+    outline: none;
+    border: 2px solid var(--primary-color);
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.home-section button:hover{
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+}
+
+footer{
+    height: 7vh;
+    background-color: var(--primary-background-color);
+    display: flex;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+/* mobile view do this when the screen size is below (768px) */
+@media (max-width: 768px){
+
+    .nav-links{
+        display: none;
+        visibility: hidden;
+    }
+    .home-section h1{
+        margin-top: 100px;
+        font-size: 55px;
+    }
+    .home-section p{
+        font-size: 18px;
+    }
+    .nav-links-side-bar{
+        /* display: block; */
+        visibility: hidden ;
+        transform: translate(-110%, 0%);
+        transition: 0.4s ease-in-out;
+    }
+    .menu-icon{
+    font-size: 30px;
+    /* display: block; */
+    visibility: visible ;
+    }
+    /* links btn the hidden section and the visible content */
+    #menu-toggle {
+        display: none;
+    }
+    #menu-toggle:checked ~ .nav-links-side-bar{
+        visibility: visible;
+        transform: translate(0%, 0%);
+    }
+    .logo{
+        color: var(--primary-color);
+        margin: 0px;
+    }
+    footer{
+        font-size: 14px;
+    }
+
+}
